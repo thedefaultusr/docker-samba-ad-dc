@@ -8,6 +8,7 @@ options {
     empty-zones-enable no;
     auth-nxdomain yes;
     forwarders { $DNS_FORWARDER; };
+    forward only;
     allow-transfer { none; };
 
     dnssec-validation no;
